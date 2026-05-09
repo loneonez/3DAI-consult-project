@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57004740724",
+    "project_id": "daiapplication-f7469",
+    "storage_bucket": "daiapplication-f7469.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57004740724:android:cffb708f9b0d79f37c8121",
+        "android_client_info": {
+          "package_name": "com.example.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCouQ2FZqSeQhnGQqoSsdA3eW99Gfk3_GY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
